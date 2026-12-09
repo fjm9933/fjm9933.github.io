@@ -1,0 +1,28 @@
+<fieldset class="method">
+  <legend>A shared draft tree</legend>
+  <input type="radio" class="sr step first" id="tree-draft" name="tree-stage" aria-describedby="draft-detail"><label for="tree-draft">Draft</label>
+  <input type="radio" class="sr step second" id="tree-rescore" name="tree-stage" aria-describedby="rescore-detail"><label for="tree-rescore">Rescore</label>
+  <input type="radio" class="sr step third" id="tree-graft" name="tree-stage" aria-describedby="graft-detail" checked><label for="tree-graft">Graft</label>
+  <div class="stage">
+    <svg class="tree-diagram" viewBox="0 0 318 140" aria-hidden="true">
+      <g class="edges">
+        <path d="M43 69 C68 69 69 26 94 26 M43 69 C68 69 69 90 94 90 M142 26 C167 26 173 12 198 12 M142 26 C167 26 173 42 198 42 M142 90 C167 90 173 70 198 70 M239 12 H265" />
+      </g>
+      <g class="graft-edges"><path d="M142 90 C166 90 177 100 198 100 M142 90 C167 90 172 129 198 129" /></g>
+      <g class="tokens">
+        <g transform="translate(2 58)"><rect width="43" height="22" rx="6"/><text x="21.5" y="15">the</text></g>
+        <g transform="translate(94 15)"><rect width="48" height="22" rx="6"/><text x="24" y="15">small</text></g>
+        <g class="graft-parent" transform="translate(94 79)"><rect width="48" height="22" rx="6"/><text x="24" y="15">old</text></g>
+        <g transform="translate(198 1)"><rect width="42" height="22" rx="6"/><text x="21" y="15">cat</text></g>
+        <g transform="translate(198 31)"><rect width="42" height="22" rx="6"/><text x="21" y="15">dog</text></g>
+        <g transform="translate(198 59)"><rect width="42" height="22" rx="6"/><text x="21" y="15">oak</text></g>
+        <g transform="translate(265 1)"><rect width="48" height="22" rx="6"/><text x="24" y="15">slept</text></g>
+        <g class="added" transform="translate(198 89)"><rect width="55" height="22" rx="6"/><text x="27.5" y="15">maple</text></g>
+        <g class="added" transform="translate(198 118)"><rect width="48" height="21" rx="6"/><text x="24" y="15">barn</text></g>
+      </g>
+    </svg>
+    <p class="detail one" id="draft-detail">The small drafter keeps expanding “the small cat” and leaves “the old oak” on the tree.</p>
+    <p class="detail two" id="rescore-detail">When called, the stronger drafter rescores earlier nodes and chooses “the old” as its graft point.</p>
+    <p class="detail three" id="graft-detail">“Maple” and “barn” join the tree under “old.” Its original child, “oak,” stays in place.</p>
+  </div>
+</fieldset>

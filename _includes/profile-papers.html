@@ -1,0 +1,22 @@
+<section class="publications" id="publications" aria-labelledby="pub-heading">
+  <div class="section-head">
+    {% if page.url == '/publications/' %}<h1 id="pub-heading">Publications</h1>{% else %}<h2 id="pub-heading">Publications</h2>{% endif %}
+    <p class="note"><span aria-hidden="true">*</span> Equal contribution</p>
+  </div>
+  {% for paper in site.data.profile_papers %}
+    <article class="{% if paper.method %}featured {{ paper.method }}{% else %}paper{% endif %}">
+      <div class="venue">{{ paper.venue }}{% if paper.distinction %}<span class="distinction">{{ paper.distinction }}</span>{% endif %}</div>
+      <div class="paper-copy">
+        <h3><a href="{{ paper.links.Paper }}" aria-label="{{ paper.title | escape }}">{% if paper.short_title %}<span class="short-title">{{ paper.short_title }}</span><span class="long-title">{{ paper.title | remove_first: paper.short_title | remove_first: ': ' | strip }}</span>{% else %}{{ paper.title }}{% endif %}</a></h3>
+        <p class="summary">{{ paper.summary }}</p>
+      </div>
+      {% if paper.method == 'treegraft' %}
+        {% include method-treegraft.html %}
+      {% elsif paper.method == 'flatness' %}
+        {% include method-flatness.html %}
+      {% endif %}
+      <p class="authors">{% for person in paper.authors %}<span>{% if person == site.name %}<strong>{{ person }}</strong>{% else %}{{ person }}{% endif %}{% if paper.equal contains person %}<sup>*</sup>{% endif %}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      <div class="paper-links">{% for link in paper.links %}<a href="{{ link[1] }}" aria-label="{{ link[0] }} for {{ paper.title | escape }}">{{ link[0] }}</a>{% endfor %}</div>
+    </article>
+  {% endfor %}
+</section>

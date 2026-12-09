@@ -1,0 +1,23 @@
+<fieldset class="method">
+  <legend>From tokens to a training set</legend>
+  <input type="radio" class="sr step first" id="flat-tokens" name="flat-stage" aria-describedby="tokens-detail" checked><label for="flat-tokens">Tokens</label>
+  <input type="radio" class="sr step second" id="flat-average" name="flat-stage" aria-describedby="average-detail"><label for="flat-average">Average</label>
+  <input type="radio" class="sr step third" id="flat-select" name="flat-stage" aria-describedby="select-detail"><label for="flat-select">Select</label>
+  <div class="stage">
+    <div class="flat-view one" aria-hidden="true">
+      <div class="distribution"><div class="bars" style="--a: 57px; --b: 9px; --c: 5px; --d: 3px; --e: 2px; --f: 2px"><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Peaked prediction</span></div>
+      <div class="distribution"><div class="bars" style="--a: 18px; --b: 16px; --c: 15px; --d: 13px; --e: 9px; --f: 7px"><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Flatter prediction</span></div>
+    </div>
+    <div class="flat-view two" aria-hidden="true">
+      <div class="flat-row"><span>Example A</span><div class="heat"><i></i><i></i><i></i><i></i><i></i></div><b>Lower mean</b></div>
+      <div class="flat-row"><span>Example B</span><div class="heat high"><i></i><i></i><i></i><i></i><i></i></div><b>Higher mean</b></div>
+    </div>
+    <div class="flat-view three" aria-hidden="true">
+      <div class="rank chosen"><span>Example B</span><b>Keep for training</b></div>
+      <div class="rank"><span>Example A</span><b>Below cutoff</b></div>
+    </div>
+    <p class="detail one" id="tokens-detail">Each bar is a possible next token. A flatter target prediction spreads probability across several candidates.</p>
+    <p class="detail two" id="average-detail">Each square represents one token. Darker squares have higher flatness. Average the token scores within each example.</p>
+    <p class="detail three" id="select-detail">Rank examples by mean flatness and retain the highest-scoring ones up to the training-data budget.</p>
+  </div>
+</fieldset>

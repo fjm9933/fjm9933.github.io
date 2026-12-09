@@ -1,0 +1,38 @@
+- title: "TreeGraft: Adaptive Multi-Drafter Grafting for Tree-Based Speculative Decoding"
+  method: treegraft
+  short_title: TreeGraft
+  venue: NeurIPS 2026
+  distinction: Spotlight
+  authors: [Jiaming Fan, Daming Cao, Canchen Huang, Jiale Fu, Jin Zhang, Junjie Gao, Kai Yang, Xiangzhong Luo, Xu Yang]
+  equal: [Jiaming Fan, Daming Cao]
+  summary: "A small drafter grows a tree of candidate continuations. At each step, a learned scheduler decides whether to call a stronger drafter. It can revisit an overlooked prefix and add continuations while keeping the branches already there."
+  links:
+    Paper: https://arxiv.org/abs/2608.26112
+    Code: https://github.com/fjm9933/TreeGraft
+    OpenReview: https://openreview.net/forum?id=dRhBDs50Cm
+- title: "Flatter Tokens are More Valuable for Speculative Draft Model Training"
+  method: flatness
+  short_title: Flatter Tokens
+  venue: ICLR 2026
+  authors: [Jiaming Fan, Daming Cao, Xiangzhong Luo, Jiale Fu, Chonghan Liu, Xu Yang]
+  equal: [Jiaming Fan, Daming Cao]
+  summary: "When several next tokens are plausible, the target model offers a richer signal for the drafter to learn. SFDD scores each token from the target model’s predictions, averages those scores within each example, and selects training examples offline."
+  links:
+    Paper: https://arxiv.org/abs/2601.18902
+    OpenReview: https://openreview.net/forum?id=wgGJE6Z1B3
+    Code: https://github.com/fjm9933/Flatness
+- title: "GraphIC: A Graph-Based In-Context Example Retrieval Model for Multi-Step Reasoning"
+  venue: AAAI 2026
+  authors: [Jiale Fu, Yaqing Wang, Simeng Han, Jiaming Fan, Xu Yang]
+  summary: "GraphIC retrieves worked examples by matching the structure of their reasoning steps to the query."
+  links:
+    Paper: https://doi.org/10.1609/AAAI.V40I36.40332
+    Code: https://github.com/jialefu/GraphIC
+- title: "Fast Large Language Model Collaborative Decoding via Speculation"
+  venue: ICML 2025
+  authors: [Jiale Fu, Yuchu Jiang, Junkai Chen, Jiaming Fan, Xin Geng, Xu Yang]
+  equal: [Jiale Fu, Yuchu Jiang]
+  summary: "Collaborating language models alternate between proposing tokens and verifying them under their combined distribution."
+  links:
+    Paper: https://proceedings.mlr.press/v267/fu25c.html
+    Code: https://github.com/Kamichanw/CoS/

@@ -1,35 +1,23 @@
 ---
+layout: research-profile
 permalink: /
-title: "About Me"
-author_profile: true
-redirect_from: 
+title: Research profile
+redirect_from:
   - /about/
   - /about.html
 ---
 
+<section class="intro" aria-labelledby="name">
+  <div class="intro-copy">
+    <p class="affiliation">Southeast University</p>
+    <h1 id="name">Jiaming Fan <span lang="zh-Hans">范家铭</span></h1>
+    <p class="role">Master’s student in Artificial Intelligence</p>
+    <p class="bio">I study how to make large language models generate text faster. In speculative decoding, I work on selecting data to train draft models and on deciding when a stronger drafter should help a smaller one.</p>
+    <div class="identity-links"><a href="mailto:jiaming.fan@seu.edu.cn">jiaming.fan@seu.edu.cn</a><span aria-hidden="true">/</span><a href="https://github.com/{{ site.author.github }}">GitHub</a></div>
+  </div>
+  <div class="portrait"><img src="{{ '/images/profile.png' | relative_url }}" width="150" height="200" alt="Portrait of Jiaming Fan"></div>
+</section>
 
+{% include profile-papers.html %}
 
-Graduate student in Artificial Intelligence at Southeast University, having completed a B.Sc. in Mathematics at the same institution. Research interests focus on speculative decoding.
-
-Education
-======
-- **Southeast University**  
-  M.Sc. in Artificial Intelligence (In Progress)
-- **Southeast University**  
-  B.Sc. in Mathematics (2025)
-  
-Research Interests
-======
-- Speculative Decoding
-
-
-Publications
-======
-- **Jiaming Fan**, Daming Cao, Xiangzhong Luo, Jiale Fu, Chonghan Liu, Xu Yang. "Flatter Tokens are More Valuable for Speculative Draft Model Training." In *The Fourteenth International Conference on Learning Representations* (**ICLR**), 2026.
-- Jiale Fu, Yuchu Jiang, Junkai Chen, **Jiaming Fan**, Xin Geng, Xu Yang. "Fast Large Language Model Collaborative Decoding via Speculation." In *Proceedings of the 42nd International Conference on Machine Learning* (**ICML**), 2025.
-- Jiale Fu, Yaqing Wang, Simeng Han, **Jiaming Fan**, Xu Yang. "GraphIC: A Graph-Based In-Context Example Retrieval Model for Multi-Step Reasoning." In *Proceedings of the AAAI Conference on Artificial Intelligence* (**AAAI**), 2026. 
-
-Email
-======
-- jiaming.fan@seu.edu.cn
-- fjm9933@163.com
+{% include profile-background.html %}
